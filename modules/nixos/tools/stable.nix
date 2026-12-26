@@ -83,9 +83,14 @@
     openssl
     opentofu
     # P
+    p7zip
+    postman
     # R
     ruby
     rgbds
+    # P
+    p7zip
+    postman
     # S
     samdump2
     sameboy

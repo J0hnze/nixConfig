@@ -15,16 +15,9 @@
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
-
-    # Home Manager (optional — uncomment to enable user-level config)
+    ./custom.nix
     # inputs.home-manager.nixosModules.default
-    ./home.nix
   ];
-
-  tester = {
-    enable = true;
-    userName = "example"; # Change this to your actual username
-  };
 
   # Bootloader.
   boot = {
@@ -45,12 +38,12 @@
   ];
 
   networking = {
-    hostName = "example"; # Define your hostname.
+    hostName = "shinji"; # Define your hostname.
     # wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
     # Configure network proxy if necessary
     # proxy.default = "http://user:password@proxy:port/";
-    # proxy.noProxy = "127.0.0.1,localhost,example.com";
+    # proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
     # Enable networking networkmanager.enable = true;
     firewall = {
@@ -98,7 +91,7 @@
       ports = [ 22 ];
       settings = {
         PasswordAuthentication = false;
-        AllowUsers = [ "example" ];
+        AllowUsers = [ "johnze" ];
         UseDns = true;
         X11Forwarding = false;
         PermitRootLogin = "prohibit-password";
@@ -147,7 +140,7 @@
     };
 
     qemuGuest.enable = true;
-    spice-vdagentd.enable = true;
+    #spice-vdagentd.enable = true;  - not needed in VMware
   };
 
   programs = {
@@ -177,7 +170,7 @@
 
   virtualisation = {
     vmware.guest.enable = true;
-    # Docker enabled via modules/nixos/tools/docker.nix
+    docker.enable = true;
   };
 
   # This value determines the NixOS release from which the default
