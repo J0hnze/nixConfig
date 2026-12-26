@@ -16,9 +16,8 @@
     nixfmt
     nuclei
     platformio
-    postman
     shuffledns
     subfinder
-    vscode
+    # vscode removed — conflicts with stable.nix vscode-extensions
   ];
 }

@@ -34,7 +34,7 @@
     in
     {
       nixosConfigurations = {
-        shinji = nixpkgs.lib.nixosSystem {
+        example = nixpkgs.lib.nixosSystem {
           inherit system pkgs;
 
           modules = [

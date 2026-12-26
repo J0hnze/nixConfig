@@ -83,7 +83,6 @@
     openssl
     opentofu
     # P
-    postman
     # R
     ruby
     rgbds

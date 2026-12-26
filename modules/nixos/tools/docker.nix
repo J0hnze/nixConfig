@@ -9,8 +9,7 @@
     enableOnBoot = true;
   };
 
-  # Optional: allow your user to run docker without sudo
-  users.users.johnze.extraGroups = [ "docker" ];
+  # Note: docker group is assigned via the tester module
 
   # ------------------------------------------------------------
   # Nessus Container
@@ -34,7 +33,7 @@
       ];
 
       # Auto start via systemd
-      autoStart = false;
+      autoStart = true;
     };
   };
 } 
