@@ -1,6 +1,7 @@
 { pkgs-unstable, ... }:
 {
   imports = [
+    ./nixos/clanker-llm.nix
     ./nixos/desktop.nix
     ./nixos/tester.nix
     ./nixos/tools/docker.nix

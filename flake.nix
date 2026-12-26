@@ -9,10 +9,11 @@
   outputs = { self, nixpkgs, nixpkgs-unstable, ... }@inputs:
   let
     hosts = [
-      #"melchior"
-       "shinji"
-      # "asuka"
-      # "rei"
+      "shinji"
+      "ramiel"
+      "voidsent"
+      "melchior"
+      "clanker"
     ];
 
     mkHost = hostName:
